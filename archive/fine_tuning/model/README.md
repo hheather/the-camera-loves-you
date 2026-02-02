@@ -1,0 +1,2 @@
+Install gguf files in this dir (ignored my .gitignore as too large for git):
+* https://huggingface.co/bartowski/cognitivecomputations_Dolphin-Mistral-24B-Venice-Edition-GGUF/blob/main/cognitivecomputations_Dolphin-Mistral-24B-Venice-Edition-Q6_K_L.gguf

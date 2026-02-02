@@ -1,0 +1,80 @@
+name: thesis-work
+channels:
+  - defaults
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.12
+  # Scientific computing
+  - numpy=2.2.6
+  - scipy=1.16.3
+  - scikit-learn=1.7.2
+  - matplotlib=3.10.7
+  - polars=1.35.1
+  
+  # PyTorch and related
+  - pytorch=2.8.0
+  - torchaudio=2.8.0
+  - torchvision=0.23.0
+  - cpuonly  # Remove this line if you have CUDA on Windows
+  
+  # Audio processing
+  - soundfile=0.13.1
+  
+  # Common utilities
+  - pillow=11.0.0
+  - pyyaml=6.0.2
+  - tqdm=4.67.1
+  - requests=2.32.5
+  - click=8.3.0
+  - joblib=1.5.2
+  - psutil=7.1.0
+  
+  # Pip dependencies (not available in conda or platform-specific versions)
+  - pip
+  - pip:
+    # Hugging Face and AI/ML
+    - accelerate==1.10.1
+    - transformers==4.56.0
+    - tokenizers==0.22.0
+    - huggingface-hub==0.34.4
+    - safetensors==0.6.2
+    
+    # Computer vision
+    - opencv-python==4.12.0.88
+    - ultralytics==8.3.223
+    - ultralytics-thop==2.0.18
+    - av==15.1.0
+    - qwen-vl-utils==0.0.11
+    
+    # OpenAI
+    - openai==1.108.2
+    
+    # Audio (Windows alternatives)
+    - sounddevice==0.5.2
+    - pyttsx3==2.99
+    
+    # Other utilities
+    - hf-xet==1.1.9
+    - lap==0.5.12
+    
+    # HTTP clients
+    - httpx==0.28.1
+    - httpcore==1.0.9
+    
+    # Type validation
+    - pydantic==2.11.9
+    - pydantic_core==2.33.2
+    - annotated-types==0.7.0
+    
+    # Additional dependencies
+    - anyio==4.11.0
+    - certifi==2025.8.3
+    - charset-normalizer==3.4.3
+    - filelock==3.13.1
+    - fsspec==2024.6.1
+    - jinja2==3.1.4
+    - packaging==25.0
+    - regex==2025.9.1
+    - typing_extensions==4.12.2
+    - typing-inspection==0.4.1

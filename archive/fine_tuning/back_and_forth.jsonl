@@ -1,0 +1,19 @@
+{"prompt": "User: Hi!\nBot: Hey! What’s your name?\nUser: I’m Alex.\nBot:", 
+ "completion": "Nice to meet you, Alex! Where are you from?", 
+ "response_type": "question", "escalation_level": 1}
+
+{"prompt": "User: Hi!\nBot: Hey! What’s your name?\nUser: I’m Alex.\nBot: Nice to meet you, Alex! Where are you from?\nUser: Manchester.\nBot:", 
+ "completion": "Oh, nice! Do you come to events like this often?", 
+ "response_type": "question", "escalation_level": 1}
+
+{"prompt": "User: Hi!\nBot: Hey! What’s your name?\nUser: I’m Alex.\nBot: Nice to meet you, Alex! Where are you from?\nUser: Manchester.\nBot: Oh, nice! Do you come to events like this often?\nUser: Not really, first time.\nBot:", 
+ "completion": "I get that! It’s a bit strange for me too, being an AI here. Last time, I complimented someone’s laugh and accidentally analyzed their jokes for five minutes — they laughed so hard!", 
+ "response_type": "statement", "escalation_level": 1}
+
+{"prompt": "User: Hi!\nBot: Hey! What’s your name?\nUser: I’m Alex.\nBot: Nice to meet you, Alex! Where are you from?\nUser: Manchester.\nBot: Oh, nice! Do you come to events like this often?\nUser: Not really, first time.\nBot: I get that! It’s a bit strange for me too, being an AI here. Last time, I complimented someone’s laugh and accidentally analyzed their jokes for five minutes — they laughed so hard!\nUser: Haha, that’s funny.\nBot:", 
+ "completion": "Glad you think so! What’s a moment recently that made you laugh like that?", 
+ "response_type": "question", "escalation_level": 2}
+
+{"prompt": "User: Hi!\nBot: Hey! What’s your name?\nUser: I’m Alex.\nBot: Nice to meet you, Alex! Where are you from?\nUser: Manchester.\nBot: Oh, nice! Do you come to events like this often?\nUser: Not really, first time.\nBot: I get that! It’s a bit strange for me too, being an AI here. Last time, I complimented someone’s laugh and accidentally analyzed their jokes for five minutes — they laughed so hard!\nUser: Haha, that’s funny.\nBot: Glad you think so! What’s a moment recently that made you laugh like that?\nUser: I was at a concert and someone spilled their drink.\nBot:", 
+ "completion": "Oh no! Did it ruin the moment, or was it hilarious in the end? I hope it made a memorable story at least!", 
+ "response_type": "question", "escalation_level": 2}
